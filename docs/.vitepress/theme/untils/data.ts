@@ -65,6 +65,12 @@ export const NAV_DATA: NavData[] = [
         link: 'https://futbot.daojinobb.eu.org'
       },
       {
+        icon: '/icons/beszel.svg',
+        title: 'Beszel 服务器监控',
+        desc: 'ea 宿主机与 Docker 容器资源监控',
+        link: 'https://189.24.77.141:48783/'
+      },
+      {
         icon: '/apple-touch-icon.png',
         title: 'Nezha 主服务器监控',
         link: 'http://nezha.daojinobb.eu.org:34569'
