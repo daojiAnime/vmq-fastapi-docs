@@ -60,9 +60,10 @@ export const NAV_DATA: NavData[] = [
     title: '自建私域',
     items: [
       {
-        icon: '/icons/vben.png',
+        icon: '/icons/futbot.svg',
         title: 'FutBot生产环境',
-        link: 'https://futbot.daojinobb.eu.org'
+        desc: 'FUT 工作台生产环境',
+        link: 'https://189.24.77.141:48782/'
       },
       {
         icon: '/icons/beszel.svg',
