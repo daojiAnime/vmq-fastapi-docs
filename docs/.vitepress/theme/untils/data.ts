@@ -66,35 +66,22 @@ export const NAV_DATA: NavData[] = [
         link: 'https://189.24.77.141:48782/'
       },
       {
+        icon: '/icons/sqbt.svg',
+        title: 'SQBT 生产环境',
+        desc: 'SQBT 自动化与 AI 助手工作台',
+        link: 'https://sqbt.daoji-anime.com/'
+      },
+      {
+        icon: '/icons/unlock.svg',
+        title: 'Unlock 市场解锁',
+        desc: '市场解锁自动化与 AI 助手工作台',
+        link: 'https://unlock.daoji-anime.com/'
+      },
+      {
         icon: '/icons/beszel.svg',
         title: 'Beszel 服务器监控',
         desc: 'ea 宿主机与 Docker 容器资源监控',
         link: 'https://189.24.77.141:48783/'
-      },
-      {
-        icon: 'https://s1.sentry-cdn.com/_static/203e3c253b6187d9b543b68ccc88b010/sentry/images/favicon.png',
-        title: 'Sentry 错误监控',
-        link: 'https://daoji-studio.sentry.io/organizations/daoji-studio/issues/?project=4510791496892416&statsPeriod=14d'
-      },
-      // {
-      //   icon: 'https://avatars.githubusercontent.com/u/22225832?s=280&v=4',
-      //   title: 'FutBot生产Portainer',
-      //   link: 'http://47.243.239.166:9000/'
-      // },
-      {
-        icon: 'https://avatars.githubusercontent.com/u/22225832?s=280&v=4',
-        title: 'FutBot Backend Portainer',
-        link: 'http://18.171.136.70:9000/'
-      },
-      {
-        icon: 'https://dozzle.dev/logo.svg',
-        title: 'FutBot Middle 日志',
-        link: 'https://webdz.daojinobb.eu.org/'
-      },
-      {
-        icon: 'https://dozzle.dev/logo.svg',
-        title: 'FutBot Backend 日志',
-        link: 'http://18.171.136.70:8080/'
       }
     ]
   },
