@@ -1,8 +1,21 @@
+import { execSync } from 'node:child_process'
 import { defineConfig } from 'vitepress'
 import markdownItTaskCheckbox from 'markdown-it-task-checkbox'
 import { groupIconMdPlugin, groupIconVitePlugin, localIconLoader } from 'vitepress-plugin-group-icons'
 
-// https://vitepress.dev/reference/site-config
+function getGitLastUpdatedMs(filePath: string): number | undefined {
+  try {
+    const out = execSync(`git log -1 --pretty="format:%ct" -- ${filePath}`, {
+      encoding: 'utf8',
+    }).trim()
+    const sec = Number(out)
+    return Number.isFinite(sec) && sec > 0 ? sec * 1000 : undefined
+  } catch {
+    return undefined
+  }
+}
+
+// https://vitepress.dev/reference/default-theme-config
 export default defineConfig({
   title: "VMQ Fastapi",
   description: "VMQ Fastapi Documents",
@@ -10,6 +23,14 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/logo.png' }]
   ],
   lastUpdated: true,
+  transformPageData(pageData) {
+    if (pageData.relativePath === 'nav/index.md') {
+      const dataTs = getGitLastUpdatedMs('docs/.vitepress/theme/untils/data.ts')
+      if (dataTs && (!pageData.lastUpdated || dataTs > pageData.lastUpdated)) {
+        pageData.lastUpdated = dataTs
+      }
+    }
+  },
   themeConfig: {
     logo: '/logo.png',
     // https://vitepress.dev/reference/default-theme-config
