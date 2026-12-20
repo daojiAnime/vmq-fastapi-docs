@@ -78,6 +78,12 @@ export const NAV_DATA: NavData[] = [
         link: 'https://unlock.daoji-anime.com/'
       },
       {
+        icon: '/icons/dr.svg',
+        title: 'DR 周赛生产环境',
+        desc: 'DR 与周赛自动化及 AI 助手工作台',
+        link: 'https://dr.daoji-anime.com/'
+      },
+      {
         icon: '/icons/beszel.svg',
         title: 'Beszel 服务器监控',
         desc: 'ea 宿主机与 Docker 容器资源监控',
